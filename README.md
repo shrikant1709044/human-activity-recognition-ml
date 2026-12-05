@@ -21,17 +21,14 @@ The activities are:
 
 ```text
 human-activity-recognition-ml/
-├── README.md
-├── LICENSE
-├── requirements.txt
+│
 ├── .gitignore
-├── notebooks/
-│   └── activity_recognition.ipynb
-├── reports/
-│   └── figures/
-├── submissions/
-│   └── README.md
-└── src/
+├── LICENSE
+├── README.md
+├── activity_recognition.ipynb
+├── requirements.txt
+│
+└── results/
     └── README.md
 ```
 
